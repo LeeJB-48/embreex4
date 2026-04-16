@@ -9,7 +9,6 @@ embreex/mesh_construction.h
 embreex/rtcore.cpp
 embreex/rtcore.pxd
 embreex/rtcore_geometry.pxd
-embreex/rtcore_geometry_user.pxd
 embreex/rtcore_ray.pxd
 embreex/rtcore_scene.cpp
 embreex/rtcore_scene.pxd

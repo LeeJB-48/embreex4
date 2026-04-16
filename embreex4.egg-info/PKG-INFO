@@ -1,6 +1,6 @@
 Metadata-Version: 2.4
 Name: embreex4
-Version: 4.4.0
+Version: 4.4.0.post1
 Summary: Python binding for Intel's Embree ray engine
 License: Copyright (c) 2015, Anthony Scopatz
         All rights reserved.
@@ -27,7 +27,7 @@ License: Copyright (c) 2015, Anthony Scopatz
         OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
         
         
-Project-URL: Source, https://github.com/trimesh/embreex
+Project-URL: Source, https://github.com/LeeJB-48/embreex4
 Requires-Python: >=3.8
 Description-Content-Type: text/markdown
 License-File: LICENSE
