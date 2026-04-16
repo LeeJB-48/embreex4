@@ -8,6 +8,7 @@ embreex/.*.swp
 embreex/*.pyc
 .*.swp
 embreex.egg-info/
+embree4/
 dist/
 *.png
 
